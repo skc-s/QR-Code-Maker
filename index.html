@@ -126,7 +126,13 @@
         .tabs button { font-size: 13px; }
       }
       @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-    </style>
+    /* Duo (2026-12-16): system pill covers top-right language select
+   in closed + open-horizontal (no safe-area-right in this app). Shift top row left 84px. */
+@media(min-width:440px) and (max-width:520px),
+      (min-width:900px) and (max-width:1000px){
+  .topbar{padding-right:84px}
+}
+</style>
   <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("./service-worker.js").catch(function(){});});}</script>
