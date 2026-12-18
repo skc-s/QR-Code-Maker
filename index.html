@@ -6,8 +6,13 @@
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="URL・テキスト・Wi-Fi・連絡先をQRコードに変換してPNG/SVGで保存できる無料ツール" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="QRコード作成 無料｜URL・テキスト・Wi-Fi・連絡先をQRに変換" />
+    <meta property="og:description" content="URL・テキスト・Wi-Fi・連絡先をQRコードに変換してPNG/SVGで保存できる無料ツール。登録不要、ブラウザですぐ使えます。" />
+    <meta property="og:url" content="https://skc-s.github.io/QR-Code-Maker/" />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" href="icons/icon-192.png" />
-    <title>QRコード作成</title>
+    <title>QRコード作成 無料｜URL・テキスト・Wi-Fi・連絡先をQRに変換</title>
     <style>
       * { box-sizing: border-box; }
       :root {
@@ -144,7 +149,8 @@
 </head>
   <body>
     <div class="wrap">
-      <div class="topbar">
+      <div class="topbar" style="justify-content:space-between">
+        <a href="https://skc-s.github.io/Free-App-Store/" style="font-size:13px;font-weight:bold;color:var(--accent);text-decoration:none">🏠 Free App Store</a>
         <label>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
           <select id="langSel" aria-label="Language"></select>
@@ -572,5 +578,6 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 
       applyLang(detectLang());
     </script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6c8162f326f24eda98be4ffb43134be2"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
